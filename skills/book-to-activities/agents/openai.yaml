@@ -1,0 +1,6 @@
+interface:
+  display_name: "Book to Activities"
+  short_description: "Turn a coursebook page into a clear English lesson"
+  default_prompt: "I’m teaching this page tomorrow. Six children, aged 9."
+policy:
+  allow_implicit_invocation: false

@@ -10,6 +10,8 @@ The shelf is a folder called "Lesson bookshelf" next to this skill, in the worki
 or in the home folder. LESSON_SHELF can name another place. To add a book, read bookshelf.md.
 """
 import sys,os,re,json,shutil
+for o in (sys.stdout,sys.stderr):
+    if hasattr(o,'reconfigure'): o.reconfigure(errors='replace')
 K=os.path.dirname(os.path.abspath(__file__)); S=os.path.dirname(K); NAME='Lesson bookshelf'; MOST=4
 NUM=dict(zip('one two three four five six seven eight nine ten eleven twelve'.split(),range(1,13)))
 CN={c:i for i,c in enumerate('零一二三四五六七八九')}

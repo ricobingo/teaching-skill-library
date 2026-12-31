@@ -19,15 +19,20 @@ There is a way back on every screen. Nothing moves by itself. The page is always
 
 ## What you do
 
-Run the commands from this skill’s folder. Keep the lesson folder outside it.
+Run the commands from this skill’s folder. Make the lesson folder in the teacher’s own working folder.
+
+**Python: the teacher never has to install it.** Find one yourself, quietly, and use it wherever you see `python3` here:
+- **In WorkBuddy**, use the one that comes with it: `~/.workbuddy/binaries/python/versions/*/bin/python3` on a Mac, `%USERPROFILE%\.workbuddy\binaries\python\versions\*\python.exe` on Windows.
+- **Anywhere else**, try `python3`, `python` and `py`.
+- **None at all?** Go on without it: see “No Python” below.
 
 **1. Find the pages.**
 `python3 kit/book.py "<the teacher’s sentence>" <new lesson folder>`
 - **READY**: open every picture it saved. Is the page number right? Can you read every word? Not told how many children, or how old? Plan for 6, and for the age `book.py` gives you. Go on, and don’t wait.
 - **ASK**: ask the teacher that one thing, and wait.
-- **A photo from the teacher?** Skip `book.py`. Save it in the lesson folder as `page-1.jpg` or `page-1.png`, the right way up. Can’t read a word? Ask for a new photo.
+- **A photo from the teacher?** Skip `book.py`. Save it in the lesson folder as `page-1.jpg` or `page-1.png`, the right way up. Can’t read a word? Ask for a new photo. Can’t see pictures with this model? Ask the teacher to choose one that can.
 - **A whole book as a PDF?** Put it on the shelf once: `bookshelf.md`.
-- **They only want to look first?** Build `example/kancil`, and give them that page. We wrote it ourselves.
+- **They only want to look first?** Give them https://ricobingo.github.io/teaching-skill-library/sample.html, or build `example/kancil`. We wrote that page ourselves.
 
 Never write from memory what is on a page. The Teacher’s Book is there? Read it, and use its questions and answers. If the two books don’t agree, the pupil’s page is right.
 
@@ -58,6 +63,13 @@ Fix `lesson.json` until it says PROBLEMS: 0. Then open every picture. Is each bo
 Fix, build again, and look again.
 
 **7. Give the teacher the page,** and two sentences: what A is, and what B is. Then one line: what you guessed, or couldn’t find. Nothing more.
+
+## No Python
+1. A photo needs no `book.py`. For ideas, read `kit/ideas.json`: search for the job, and open three.
+2. Copy `kit/blank.html` into the lesson folder. Call it `Lesson.html`.
+3. Next to it, put the photo and `lesson.js`. That file is `window.LESSON = {…};`, with the same things inside as `lesson.json`.
+4. Nothing checks the lesson for you now. So count the words with the table in `guide.md`, and do the list in step 6 slowly.
+5. Tell the teacher to keep the three files together.
 
 ## When the teacher answers
 | The teacher says | You do |

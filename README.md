@@ -2,7 +2,7 @@
 
 **Free tools that help your AI do one teaching job well. You stay in charge.**
 
-[Open a sample lesson](https://ricobingo.github.io/teaching-skill-library/) · [Add it to your AI](#add-it-to-your-ai)
+[Open a sample lesson](https://ricobingo.github.io/teaching-skill-library/sample.html) · [Add it to your AI](#add-it-to-your-ai) · [中文说明](https://ricobingo.github.io/teaching-skill-library/)
 
 ![The sample lesson: choose a plan, take a step out, open a step, and use another idea](docs/pictures/how-it-works.gif)
 
@@ -21,7 +21,7 @@ You get one simple page, with **two lesson plans side by side**.
 - **You decide.** Take a step out, put it back, or use another idea.
 - **You always know what to say.** Every step has your words, a quick check, help when it’s hard, and more to do when it’s easy.
 
-**Look before you add anything.** [Open the sample lesson](https://ricobingo.github.io/teaching-skill-library/) and click around. You don’t need an account.
+**Look before you add anything.** [Open the sample lesson](https://ricobingo.github.io/teaching-skill-library/sample.html) and click around. You don’t need an account.
 
 [See everything it does →](skills/book-to-activities)
 
@@ -41,31 +41,28 @@ More skills will come. Each one gets its own folder here.
 
 ## Add it to your AI
 
-You need two things on your computer: **[Claude Code](https://claude.com/claude-code)**, an AI helper that can work with your files (it usually needs a paid Claude plan), and **Python 3**, which is free. Not sure about Python? Ask Claude Code, “Do I have Python 3?”
+First, **[download the skill](https://ricobingo.github.io/teaching-skill-library/book-to-activities.zip)** (one zip file).
 
-**The easy way.** Copy this to Claude Code:
+| Your AI | How to add it | How to call it |
+|---|---|---|
+| **WorkBuddy** | 技能 → 添加技能 → 上传技能, then choose the zip | type `/` and choose it |
+| **Codex** | unzip it into `.agents/skills` in your home folder | type `$` and choose it |
+| **Claude Code** | unzip it into `.claude/skills` in your home folder | type `/` and choose it |
+
+**Or let your AI do it.** Copy this to Codex or Claude Code:
 
 ```
-Please add the skill “book-to-activities” from https://github.com/ricobingo/teaching-skill-library
+Please open https://ricobingo.github.io/teaching-skill-library/ and add the skill “book-to-activities” for me.
 Read its files first, and tell me what it does. Then show me the sample lesson.
 ```
 
-**Or type these two lines,** one at a time:
+Now start a new chat, choose the skill, and send a photo of your page:
 
 ```
-/plugin marketplace add ricobingo/teaching-skill-library
-/plugin install book-to-activities@teaching-skill-library
+I’m teaching this page tomorrow. Six children, aged 9.
 ```
 
-**Or do it by hand.** Press the green **Code** button, then **Download ZIP**. Copy the folder `skills/book-to-activities` into `.claude/skills` in your home folder.
-
-Now start a new chat. Type `/book-to-activities`, choose it from the list, and send your first page:
-
-```
-/book-to-activities I’m teaching this page tomorrow. Six children, aged 9.
-```
-
-**Do you only use AI in a web browser?** We haven’t tested that yet. You can still open the sample lesson and use its ideas. Other AI helpers may work too, but we’ve only tested Claude Code.
+**You need** an AI helper that can see pictures and work with files on your computer. **You don’t need to install Python.** The skill uses the one inside your AI app, or works without it. Some helpers need a paid plan.
 
 ---
 

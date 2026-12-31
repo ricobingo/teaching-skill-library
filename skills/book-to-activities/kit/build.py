@@ -6,7 +6,9 @@
 
 It lists every problem. The page is only written when there are none. Mend lesson.json, never this file.
 """
-import sys,os,re,json,base64,struct,subprocess,shutil,glob
+import sys,os,re,json,base64,struct,subprocess,shutil,glob,pathlib
+for o in (sys.stdout,sys.stderr):
+    if hasattr(o,'reconfigure'): o.reconfigure(errors='replace')      # so an old Windows window never stops the work
 K=os.path.dirname(os.path.abspath(__file__)); PICS=os.path.join(K,'pictures')
 SIT=['red8','blue8','deer6','deer8','croc5','jumper6','captain6','photo6']
 TAGS=('KEEP','CHANGE','ADD')
@@ -164,10 +166,24 @@ def build(folder):
     out=os.path.join(folder,'Lesson - %s.html'%re.sub(r'[\\/:*?"<>|]','',L['title'])); open(out,'w',encoding='utf-8').write(h)
     print('PAGE: %s (%.1f MB)'%(out,os.path.getsize(out)/1e6)); return L,out
 
+def blank():
+    """for us, not for teachers: writes kit/blank.html, a page that needs no Python. Run it again after any change in kit/"""
+    pic={os.path.basename(f)[:-5]:b64(f,'image/webp') for f in sorted(glob.glob(os.path.join(PICS,'*.webp')))}
+    font=''.join('@font-face{font-family:Nunito;font-weight:%d;src:url(%s)}'%(x,b64(os.path.join(K,'font','n%d.woff2'%x),'font/woff2')) for x in (400,600,700,800))
+    r=lambda f:open(os.path.join(K,f),encoding='utf-8').read()
+    first="""const L=window.LESSON,PIC=%s,SIT=%s,WHY={...%s,...(L.quotes||{})};
+for(const p of 'AB')L.plans[p].steps=L.plans[p].steps.map(s=>{if(!s.same)return s;const o=L.plans[s.same[0]].steps[s.same.slice(1)-1],c={...o,...s};delete c.same;return c});
+if(L.scene)PIC.scene=PIC[L.scene];
+Promise.all(L.pages.map((g,i)=>new Promise(ok=>{const m=new Image();m.onload=()=>{g.w=m.naturalWidth;g.h=m.naturalHeight;ok()};m.onerror=()=>{g.w=1000;g.h=1400;ok()};PIC['page'+(i+1)]=m.src=g.file}))).then(()=>{document.title=L.title;
+%s
+});"""%(json.dumps(pic),json.dumps(SIT),json.dumps(json.load(open(os.path.join(K,'reasons.json'),encoding='utf-8')),ensure_ascii=False).replace('</','<\\/'),r('page.js'))
+    h='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lesson</title><style>%s%s</style><div id="app"></div><div id="big"><button class="b2" data-close>Close</button><div class="book"></div></div><script src="lesson.js"></script><script>%s</script></html>'%(font,r('page.css'),first)
+    open(os.path.join(K,'blank.html'),'w',encoding='utf-8').write(h); print('kit/blank.html (%.1f MB)'%(len(h)/1e6))
+
 def shots(L,out):
-    c=next((x for x in ('chromium','google-chrome','chrome','msedge','/Applications/Google Chrome.app/Contents/MacOS/Google Chrome') if shutil.which(x) or os.path.exists(x)),None)
+    c=next((x for x in ('chromium','google-chrome','chrome','msedge','/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',r'C:\Program Files\Google\Chrome\Application\chrome.exe',r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe') if shutil.which(x) or os.path.exists(x)),None)
     if not c: return print('No Chrome here, so no pictures. Open the page yourself and look at every screen.')
-    d=os.path.join(os.path.dirname(out),'look'); shutil.rmtree(d,ignore_errors=True); os.makedirs(d); url='file://'+os.path.abspath(out).replace(' ','%20')
+    d=os.path.join(os.path.dirname(out),'look'); shutil.rmtree(d,ignore_errors=True); os.makedirs(d); url=pathlib.Path(os.path.abspath(out)).as_uri()
     S=[('0-choose','')]+[(p,p) for p in 'AB']+[('%s%d'%(p,i+1),'%s/%d'%(p,i+1)) for p in 'AB' for i in range(len(L['plans'][p]['steps']))]
     have=lambda n:os.path.exists(os.path.join(d,n+'.png'))
     for turn in range(3):      # a busy computer can lose a picture, so try again
@@ -184,6 +200,7 @@ def shots(L,out):
 
 if __name__=='__main__':
     a=[x for x in sys.argv[1:] if not x.startswith('--')]
+    if '--blank' in sys.argv: sys.exit(blank())
     if not a: sys.exit(__doc__)
     L,out=build(a[0])
     if '--shots' in sys.argv: shots(L,out)
