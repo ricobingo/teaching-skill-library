@@ -1,0 +1,11 @@
+__pycache__/
+look/
+core
+.DS_Store
+.env*
+# books and lessons stay on your own computer
+Lesson bookshelf/
+*.pdf
+page-*.jpg
+teachers-book-*.jpg
+!skills/book-to-activities/example/kancil/page-1.jpg

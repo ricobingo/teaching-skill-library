@@ -1,0 +1,14 @@
+{
+  "name": "teaching-skill-library",
+  "owner": { "name": "Teaching Skill Library" },
+  "metadata": { "description": "Small AI skills for teachers. Each one does one job, and the teacher stays in charge." },
+  "plugins": [
+    {
+      "name": "book-to-activities",
+      "description": "Turns a coursebook page into a clear English lesson, with two plans to choose from.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/book-to-activities"]
+    }
+  ]
+}

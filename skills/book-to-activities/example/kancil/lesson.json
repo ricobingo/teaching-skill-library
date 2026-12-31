@@ -1,0 +1,1499 @@
+{
+ "title": "Kancil crosses the river",
+ "book": "A sample page we wrote",
+ "who": "children",
+ "aim": "In both plans, every child can say how Kancil crossed the river, and explain another way to cross it.",
+ "note": "No class has tried this lesson yet. The minutes are our estimate. We wrote the page for this example. Kancil is an old story from Indonesia.",
+ "scene": "river",
+ "pages": [
+  {
+   "file": "page-1.jpg",
+   "name": "Sample page"
+  }
+ ],
+ "boxes": {
+  "before": [
+   [
+    1,
+    4.0,
+    6.6,
+    96.0,
+    11.3
+   ]
+  ],
+  "play": [
+   [
+    1,
+    3.7,
+    12.0,
+    96.3,
+    83.8
+   ]
+  ],
+  "ex2": [
+   [
+    1,
+    4.0,
+    85.1,
+    71.4,
+    88.9
+   ]
+  ],
+  "think": [
+   [
+    1,
+    4.0,
+    88.9,
+    45.7,
+    92.7
+   ]
+  ],
+  "words": [
+   [
+    1,
+    4.0,
+    92.8,
+    79.3,
+    96.6
+   ]
+  ]
+ },
+ "plans": {
+  "A": {
+   "name": "Follow the book",
+   "line": "Everything on the page, in the same order. Children also act the play, compare ideas and guess words.",
+   "can": "act the play, and choose the best way to cross the river, with a reason.",
+   "good": "children who are shy, read slowly, or need the basic words first.",
+   "pic": [
+    [
+     "red6",
+     ""
+    ],
+    [
+     "blue6",
+     "I want those water apples!"
+    ]
+   ],
+   "why": [
+    [
+     "The book’s order is good: first Kancil’s idea, then their own ideas, then the best one. So we keep it.",
+     "CELTA 4b"
+    ],
+    [
+     "We change only three steps. Children act, compare and guess, so nobody just listens.",
+     "Training change"
+    ],
+    [
+     "When a child is stuck, we help with the same task. We never give an easier one.",
+     "Support"
+    ]
+   ],
+   "steps": [
+    {
+     "name": "What do you want to eat?",
+     "tag": "KEEP",
+     "min": 6,
+     "one": "Pairs say what they want to eat. Then you show two animals from the play, and children guess about them.",
+     "do": [
+      "Tell your partner one thing you really want to eat now. Say why.",
+      "Look at two animal photos. Say what you think they are.",
+      "Guess: one of them is hungry. What does it want to eat?"
+     ],
+     "say": [
+      [
+       "Say",
+       "I really want some hot soup, because it’s cold today. What do you want to eat now? Tell your partner, and say why."
+      ],
+      [
+       "Show",
+       "Look! These two animals are in the play. What are they?",
+       "A mouse deer and a crocodile. Don’t tell them yet."
+      ],
+      [
+       "Ask",
+       "One is small, and one is big. Which one do you think is cleverer?",
+       "Any answer is fine. They’ll find out in the play."
+      ],
+      [
+       "Ask",
+       "What does each animal want to eat?",
+       "Let them guess."
+      ]
+     ],
+     "talk": [
+      [
+       "red1",
+       "I really want some noodles, because I’m cold."
+      ],
+      [
+       "blue1",
+       "I want a mango!"
+      ],
+      [
+       "red5",
+       "What’s that small animal?"
+      ],
+      [
+       "blue5",
+       "Maybe it’s a baby deer."
+      ]
+     ],
+     "check": "Every child says what they want to eat, and guesses about one animal.",
+     "hard": "Say two foods, and let them choose: “Rice or noodles?” Then ask the question again, without the choice.",
+     "easy": "Ask your partner two more questions about their food.",
+     "groups": {
+      "1": "You are the partner.",
+      "6": "Three pairs.",
+      "12": "Six pairs, all talking at once."
+     },
+     "aim": "Remember food words, and meet the two animals in the play.",
+     "good": "a shy child who needs an easy start.",
+     "book": "The page asks: what do you really want to eat now? Children tell a partner.",
+     "why": [
+      "The play starts with an animal who really wants to eat something. So children start with the food they want.",
+      "CELTA 1a"
+     ],
+     "need": "Two photos: a real mouse deer and a real crocodile.",
+     "parts": [
+      "before"
+     ]
+    },
+    {
+     "name": "Read the play",
+     "tag": "KEEP",
+     "min": 14,
+     "one": "Children guess the story from the pictures. Then they listen, read and answer your questions, one scene at a time.",
+     "do": [
+      "Look at the three pictures and the title. Guess the story.",
+      "Listen and read Scene 1. What is Kancil’s problem?",
+      "Listen and read Scenes 2 and 3. Answer the questions after each one.",
+      "Tell a partner how Kancil crossed the river."
+     ],
+     "say": [
+      [
+       "Say",
+       "Look at the title and the three pictures. What do you think happens?"
+      ],
+      [
+       "Say",
+       "Now I’ll read the play aloud, one scene at a time. Follow the words with your finger."
+      ],
+      [
+       "Scene 1",
+       "What does Kancil want? What is the problem?",
+       "He wants the water apples. They’re on the other side, and the river is full of crocodiles."
+      ],
+      [
+       "Scene 1",
+       "What does he tell the crocodiles?",
+       "The King is giving a big dinner, and they can all come."
+      ],
+      [
+       "Scene 2",
+       "Why do the crocodiles make a line?",
+       "Kancil says he wants to count them."
+      ],
+      [
+       "Scene 2",
+       "Why does he really want a line?",
+       "He needs a bridge."
+      ],
+      [
+       "Scene 3",
+       "Is there really a dinner? How do you know?",
+       "No. Kancil says, “There is no dinner.”"
+      ],
+      [
+       "Scene 3",
+       "How do the crocodiles feel at the end? Why?",
+       "Angry, because he tricked them."
+      ],
+      [
+       "Scene 3",
+       "What does the story teach us?",
+       "Being clever is better than being big."
+      ],
+      [
+       "Word",
+       "I say, “Look, a bird!” You look, and I take your pencil. Did I trick you?",
+       "Yes. You believed something that wasn’t true."
+      ],
+      [
+       "Say",
+       "Now tell your partner how Kancil crossed the river."
+      ]
+     ],
+     "talk": [
+      [
+       "blue6",
+       "He told them about a big dinner."
+      ],
+      [
+       "red6",
+       "And they made a line."
+      ],
+      [
+       "blue5",
+       "Why?"
+      ],
+      [
+       "red1",
+       "Because he said he wanted to count them. Then he walked over their backs!"
+      ]
+     ],
+     "check": "Every child can tell a partner how the trick works.",
+     "hard": "Read the scene aloud again. They put a finger on the right line. Then they say the answer.",
+     "easy": "Find words in Scene 1 that show Kancil has a plan.",
+     "groups": {
+      "1": "You read aloud. Then the child tells you about the trick.",
+      "6": "You read to everyone. Then three pairs.",
+      "12": "You read to everyone. Then six pairs."
+     },
+     "parts": [
+      "play"
+     ],
+     "aim": "Understand the whole play, and how the trick works.",
+     "good": "a child who reads slowly: they see and hear the words together.",
+     "book": "Children read the play, and answer one question: how does Kancil cross the river?",
+     "why": [
+      "One question for a whole play isn’t much. A few more, scene by scene, help everyone follow the story.",
+      "CELTA 3a"
+     ]
+    },
+    {
+     "name": "Act the play",
+     "tag": "CHANGE",
+     "min": 11,
+     "one": "You read the play once more. Then small groups act it.",
+     "do": [
+      "Listen to the whole play again, and follow the words.",
+      "Choose a part: Narrator, Kancil, Crocodile 1 or Crocodile 2. Practise once.",
+      "Stand up and act it. The crocodiles make a line. Kancil walks past them and counts.",
+      "Change parts, and act it again."
+     ],
+     "say": [
+      [
+       "Say",
+       "I’ll read the whole play again. How does each animal sound?"
+      ],
+      [
+       "Say",
+       "Choose your parts, and practise once. The crocodiles are hungry. Kancil is small, but he isn’t scared."
+      ],
+      [
+       "Say",
+       "Now stand up. Crocodiles, make a line. Kancil, walk past them and count. Don’t jump on anyone."
+      ],
+      [
+       "Check",
+       "Does Kancil jump on the crocodiles?",
+       "No. He walks past and counts."
+      ],
+      [
+       "Say",
+       "Change parts. This time, look at the other person when you speak."
+      ]
+     ],
+     "talk": [
+      [
+       "croc6",
+       "A big dinner? I was going to eat you, but dinner sounds better!"
+      ],
+      [
+       "croc3",
+       "How can you count us? We never stay still."
+      ],
+      [
+       "deer3",
+       "Easy! Make a line."
+      ]
+     ],
+     "check": "Every child reads two different parts. You can hear who is hungry, and who is clever.",
+     "hard": "They listen to their lines and say them with you, two times. They do the same for their second part.",
+     "easy": "Look at your line, look up, and say it without reading.",
+     "groups": {
+      "1": "The child is Kancil. You read all the other parts. Then swap.",
+      "6": "Two groups of three. One child reads the Narrator and Crocodile 2.",
+      "12": "Three groups of four, all acting at once."
+     },
+     "aim": "Read the whole play again, and say it with feeling.",
+     "good": "a child who learns by moving, or needs to read aloud.",
+     "book": "The page is called “Read and act”, but it doesn’t say how to act the play.",
+     "why": [
+      "If they act it, they still read every word. They also have to understand how each animal feels.",
+      "Delta 6b"
+     ],
+     "swap": [
+      {
+       "when": "If it’s too noisy",
+       "name": "A radio play",
+       "one": "Children sit down, and make a radio play. They can use only their voices.",
+       "do": [
+        "Listen to the whole play again, and follow the words.",
+        "Choose your parts, and sit with your backs to each other.",
+        "Read the play. Nobody can see you, so your voice must show how you feel.",
+        "Change parts, and read it again."
+       ],
+       "say": [
+        [
+         "Say",
+         "I’ll read the whole play again. How does each animal sound?"
+        ],
+        [
+         "Say",
+         "We’re on the radio. Choose your parts, and sit back to back. Nobody can see your face, so your voice must show how you feel."
+        ],
+        [
+         "Check",
+         "Can people on the radio see your face?",
+         "No. They can only hear my voice."
+        ],
+        [
+         "Say",
+         "Change parts, and read it again."
+        ]
+       ],
+       "talk": [
+        [
+         "blue6",
+         "He tricked us!"
+        ],
+        [
+         "red6",
+         "Say it again. You’re angry!"
+        ]
+       ],
+       "check": "With your eyes closed, you can tell who is speaking.",
+       "hard": "They listen to their lines and say them with you, two times. They do the same for their second part.",
+       "easy": "Add one quiet sound for each scene, like water or feet.",
+       "groups": {
+        "1": "The child is Kancil. You read all the other parts. Then swap.",
+        "6": "Two groups of three. One child reads the Narrator and Crocodile 2.",
+        "12": "Three groups of four, in different corners of the room."
+       }
+      },
+      {
+       "when": "If it isn’t fun enough",
+       "name": "What are you really thinking?",
+       "one": "Children act the play. When you clap, everyone stops, and one animal says what it is thinking.",
+       "do": [
+        "Listen to the whole play again, and follow the words.",
+        "Choose your parts, and act the play.",
+        "Hear a clap? Stop. The last animal that spoke says what it is really thinking.",
+        "Change parts, and act it again."
+       ],
+       "say": [
+        [
+         "Say",
+         "I’ll read the whole play again. What is each animal really thinking?"
+        ],
+        [
+         "Say",
+         "Choose your parts, and act the play. When I clap, stop. The last animal that spoke says, “I’m thinking…”"
+        ],
+        [
+         "Check",
+         "I clap after Kancil’s line. Who tells us what they’re thinking?",
+         "Kancil."
+        ],
+        [
+         "Say",
+         "Now change parts. I’ll clap in different places."
+        ]
+       ],
+       "talk": [
+        [
+         "deer7",
+         "Good morning, Crocodiles! The King is giving a big dinner."
+        ],
+        [
+         "blue5",
+         "Clap! What are you thinking?"
+        ],
+        [
+         "deer1",
+         "I’m thinking… please don’t eat me!"
+        ]
+       ],
+       "check": "Every child reads two parts, and says one thing their animal is thinking.",
+       "hard": "They start with one word: happy, hungry, scared or angry. Then they say why.",
+       "easy": "Say something the animal would never say aloud.",
+       "groups": {
+        "1": "The child is Kancil. You read the other parts. Clap for each other.",
+        "6": "Two groups of three. One child reads the Narrator and Crocodile 2.",
+        "12": "Three groups of four. The Narrator claps, once for each animal."
+       }
+      }
+     ]
+    },
+    {
+     "name": "Other ways across",
+     "tag": "KEEP",
+     "min": 10,
+     "one": "Groups think of other ways to help Kancil cross. You write every idea on the board.",
+     "do": [
+      "Look at the pictures again. What could Kancil use?",
+      "In your group, think of three other ways to cross the river.",
+      "Tell the class your ideas. Listen: did another group have the same one?"
+     ],
+     "say": [
+      [
+       "Say",
+       "Kancil used the crocodiles. What else could he use? Think of three other ways to cross the river."
+      ],
+      [
+       "Say",
+       "Each of you says at least one idea. Say, “Kancil could…”"
+      ],
+      [
+       "Check",
+       "Can we use the crocodiles’ backs again?",
+       "No. We need other ways."
+      ],
+      [
+       "Say",
+       "Tell us your ideas. I’ll write them all on the board."
+      ],
+      [
+       "Ask",
+       "Which groups had the same idea?"
+      ]
+     ],
+     "talk": [
+      [
+       "red1",
+       "Kancil could make a boat."
+      ],
+      [
+       "blue5",
+       "What could he use?"
+      ],
+      [
+       "red5",
+       "Some wood from the forest."
+      ],
+      [
+       "blue1",
+       "Or he could ask a bird to bring him the fruit!"
+      ]
+     ],
+     "check": "Every child says one idea in a full sentence. The board has at least five different ideas.",
+     "hard": "Point to one thing in the picture, like the tree. Ask, “What could he do with this?”",
+     "easy": "Think of a way that doesn’t need any help from another animal.",
+     "groups": {
+      "1": "You think, too. Find five different ways together.",
+      "6": "Two groups of three.",
+      "12": "Four groups of three."
+     },
+     "parts": [
+      "ex2"
+     ],
+     "aim": "Think of new ideas, and say them clearly.",
+     "good": "a child who likes solving problems, and has more than one idea.",
+     "book": "The page asks for three ways to cross the river.",
+     "why": [
+      "There are many good answers, so children really have something to say. It works as it is.",
+      "CELTA 4g"
+     ]
+    },
+    {
+     "name": "Safer, faster, easier",
+     "tag": "CHANGE",
+     "min": 10,
+     "one": "Groups compare the ideas on the board and choose the best one. Then everyone writes why.",
+     "do": [
+      "Answer together: How did Kancil cross the river? Was it a good idea?",
+      "Choose two ways to cross the river. Which one is safer? Which one is faster? Which one is easier?",
+      "Choose the best one. Tell the class, and say why.",
+      "Alone, write two sentences: the best way, and why it’s better than another way."
+     ],
+     "say": [
+      [
+       "Ask",
+       "How did Kancil cross the river? Was it a good idea?",
+       "He walked over the crocodiles’ backs. Yes, it worked."
+      ],
+      [
+       "Say",
+       "Now choose two ways to cross the river. Which one is safer? Faster? Easier? Choose the best one, and tell us why it’s better than the other one."
+      ],
+      [
+       "Check",
+       "Is it enough to say, “I like the boat”?",
+       "No. We compare it with another idea, and say why."
+      ],
+      [
+       "Say",
+       "Tell us your best idea. Why is it better?"
+      ],
+      [
+       "Say",
+       "Now write two sentences, alone."
+      ]
+     ],
+     "talk": [
+      [
+       "blue1",
+       "A boat is faster than a bridge."
+      ],
+      [
+       "red5",
+       "But a bridge is safer."
+      ],
+      [
+       "blue5",
+       "Why?"
+      ],
+      [
+       "red1",
+       "Because the crocodiles can’t bite it if it’s high."
+      ]
+     ],
+     "check": "Two sentences from every child, with a comparison and a reason.",
+     "hard": "Ask one question at a time: “Which one is safer?” Then ask, “Why?” They still write both sentences.",
+     "easy": "Find a problem with your best idea. How could Kancil solve it?",
+     "groups": {
+      "1": "You are the rest of the group.",
+      "6": "Two groups of three.",
+      "12": "Four groups of three."
+     },
+     "parts": [
+      "think"
+     ],
+     "aim": "Choose the best idea, and give a good reason.",
+     "good": "a child who answers quickly, but gives no reason.",
+     "book": "The page asks: which way is the best? Children say why.",
+     "why": [
+      "The page asks for a reason. Three clear questions, “safer, faster, easier?”, help children find one.",
+      "CELTA 3b"
+     ],
+     "swap": [
+      {
+       "when": "If they need to move",
+       "name": "Stand by your idea",
+       "one": "Four ideas are on the walls. Children stand by the best one, and try to bring others to it.",
+       "do": [
+        "Answer together: How did Kancil cross the river? Was it a good idea?",
+        "Walk to the idea you think is best.",
+        "Tell someone at a different idea why yours is better. Move if they change your mind.",
+        "Sit down. Alone, write two sentences: the best way, and why it’s better than another way."
+       ],
+       "need": "Four ways to cross the river, on paper, on the walls.",
+       "say": [
+        [
+         "Ask",
+         "How did Kancil cross the river? Was it a good idea?",
+         "He walked over the crocodiles’ backs. Yes, it worked."
+        ],
+        [
+         "Say",
+         "Four ideas are on the walls. Stand by the best one."
+        ],
+        [
+         "Say",
+         "Find someone at a different idea. Tell them why yours is better. If they give you a better reason, you can move."
+        ],
+        [
+         "Check",
+         "Do you move because your friend is there?",
+         "No. I move if the reason is better."
+        ],
+        [
+         "Say",
+         "Now sit down, and write two sentences, alone."
+        ]
+       ],
+       "talk": [
+        [
+         "red2",
+         "Come to the bridge! It’s safer than the rocks."
+        ],
+        [
+         "blue1",
+         "Why?"
+        ],
+        [
+         "red1",
+         "Because rocks are wet, and he could fall."
+        ],
+        [
+         "blue3",
+         "OK, I’m coming!"
+        ]
+       ],
+       "check": "Every child gives a reason aloud, and then writes two sentences.",
+       "hard": "They practise one reason with you before they walk: “It’s safer, because…”",
+       "easy": "Try to bring two people to your idea.",
+       "groups": {
+        "1": "Put the ideas on the table. You each put a coin on one. Try to change each other’s mind.",
+        "6": "Everyone walks. If they all choose the same idea, you stand by another one.",
+        "12": "Everyone walks. Then they find someone at a different idea."
+       }
+      },
+      {
+       "when": "If it’s too noisy",
+       "name": "Order the ideas",
+       "one": "Pairs write four ideas in order, from best to worst. Then they compare quietly.",
+       "do": [
+        "Answer together: How did Kancil cross the river? Was it a good idea?",
+        "With a partner, write four ideas from the board in order, best to worst.",
+        "Show another pair. Find one place where your lists are different, and explain it quietly.",
+        "Alone, write two sentences: the best way, and why it’s better than another way."
+       ],
+       "say": [
+        [
+         "Ask",
+         "How did Kancil cross the river? Was it a good idea?",
+         "He walked over the crocodiles’ backs. Yes, it worked."
+        ],
+        [
+         "Say",
+         "With your partner, choose four ideas. Write them in order. Number 1 is the best."
+        ],
+        [
+         "Say",
+         "Think about three things: is it safe, is it fast, is it easy?"
+        ],
+        [
+         "Check",
+         "Is number 4 the best?",
+         "No. Number 1 is the best."
+        ],
+        [
+         "Say",
+         "Show another pair. Find one difference, and say why. Then write two sentences, alone."
+        ]
+       ],
+       "talk": [
+        [
+         "blue6",
+         "Why is the boat number 4?"
+        ],
+        [
+         "red6",
+         "Because crocodiles are stronger than a small boat."
+        ]
+       ],
+       "check": "Two sentences from every child, with a comparison and a reason.",
+       "hard": "They start with only the best one and the worst one. Then they put the other two in the middle.",
+       "easy": "Change one thing in your number 4, so that it becomes number 1.",
+       "groups": {
+        "1": "You each write your own order. Then compare.",
+        "6": "Three pairs. Each pair shows the next pair.",
+        "12": "Six pairs. Each pair works with the pair next to it."
+       }
+      }
+     ]
+    },
+    {
+     "name": "Guess my word",
+     "tag": "CHANGE",
+     "min": 9,
+     "one": "Pairs write what three words mean. Then they write a clue for a secret word, and another pair guesses it.",
+     "do": [
+      "Close your books. With a partner, write what these mean: mouse deer, water apple, bridge.",
+      "Read them to another pair. Can they make one clearer?",
+      "Now choose a secret word from the play. Write what it means, but don’t use the word.",
+      "Read it to the other pair. Can they guess it?"
+     ],
+     "say": [
+      [
+       "Say",
+       "Books closed. Look at the board: mouse deer, water apple, bridge. Write one sentence for each. What does it mean?"
+      ],
+      [
+       "Say",
+       "For example: “A mouse deer is a very small animal.” Can you say more than that?"
+      ],
+      [
+       "Say",
+       "Read your sentences to another pair. Help each other make one clearer."
+      ],
+      [
+       "Say",
+       "Now choose a secret word from the play. Write what it means. Don’t say the word!"
+      ],
+      [
+       "Check",
+       "My secret word is “river”. Can I say, “A river is…”?",
+       "No. You can’t say the word."
+      ]
+     ],
+     "talk": [
+      [
+       "blue6",
+       "It’s long, it’s full of water, and crocodiles can live in it."
+      ],
+      [
+       "red5",
+       "Is it the sea?"
+      ],
+      [
+       "blue5",
+       "No. The sea isn’t long."
+      ],
+      [
+       "red7",
+       "It’s a river!"
+      ]
+     ],
+     "check": "Every pair writes four clear sentences, and another pair guesses their secret word.",
+     "hard": "They answer: “What kind of thing is it? What is it like? Where can you find it?” Then they write.",
+     "easy": "Write a sentence for “clever” or “hungry”. Those are harder to explain.",
+     "groups": {
+      "1": "You both write. Then guess each other’s secret word.",
+      "6": "Three pairs. Each pair reads to the next pair.",
+      "12": "Six pairs. Two pairs work together."
+     },
+     "aim": "Explain a word clearly, in a full sentence.",
+     "good": "a child who knows the words, and needs to explain them in full sentences.",
+     "book": "The page asks what three words mean: mouse deer, water apple and bridge.",
+     "why": [
+      "The book’s task stays. Now another pair really needs the sentence, because they have to guess the word.",
+      "Training use"
+     ],
+     "swap": [
+      {
+       "when": "If it isn’t fun enough",
+       "name": "Behind you!",
+       "one": "One child can’t see the word on the board. The others explain it until they guess.",
+       "do": [
+        "Close your books. With a partner, write what these mean: mouse deer, water apple, bridge.",
+        "One child sits with their back to the board. You write a word from the play.",
+        "The others explain it in full sentences. They can’t say the word.",
+        "Change the child after each word."
+       ],
+       "say": [
+        [
+         "Say",
+         "Books closed. Write one sentence for each word: mouse deer, water apple, bridge."
+        ],
+        [
+         "Say",
+         "Now one of you sits here, and can’t see the board. I’ll write a word from the play. Everyone else, explain it in sentences. Don’t say the word."
+        ],
+        [
+         "Check",
+         "The word is “dinner”. Can I say, “Dinner is…”?",
+         "No. You can’t say the word."
+        ],
+        [
+         "Say",
+         "Good guess! Who’s next?"
+        ]
+       ],
+       "talk": [
+        [
+         "blue2",
+         "You eat it in the evening, with your family."
+        ],
+        [
+         "red7",
+         "Dinner!"
+        ]
+       ],
+       "check": "Every child writes three sentences, and explains at least one word aloud.",
+       "hard": "Give them a start: “It’s an animal that…”, “It’s a place where…” They finish the sentence.",
+       "easy": "Explain it in one sentence only.",
+       "groups": {
+        "1": "The child explains a word, and you guess. Then swap.",
+        "6": "One group. Each child guesses once.",
+        "12": "Two groups of six, far apart. Give each group different words on cards."
+       }
+      },
+      {
+       "when": "If it’s too easy",
+       "name": "Find the wrong one",
+       "one": "Pairs write four sentences about words. One is wrong. Another pair finds it and corrects it.",
+       "do": [
+        "Close your books. With a partner, write what these mean: mouse deer, water apple, bridge.",
+        "Choose one more word from the play, and write what it means.",
+        "Change one of your four sentences, so that it’s a little bit wrong.",
+        "Swap with another pair. Find the wrong one, and correct it."
+       ],
+       "say": [
+        [
+         "Say",
+         "Books closed. Write one sentence for each word: mouse deer, water apple, bridge. Then choose one more word from the play."
+        ],
+        [
+         "Say",
+         "Now make one sentence a little bit wrong. Make it hard to find."
+        ],
+        [
+         "Check",
+         "How many sentences are wrong?",
+         "Only one."
+        ],
+        [
+         "Say",
+         "Swap. Find the wrong one, and write it correctly."
+        ]
+       ],
+       "talk": [
+        [
+         "red6",
+         "“A bridge goes under a river.”"
+        ],
+        [
+         "blue5",
+         "That’s wrong! It goes over a river, so people can cross."
+        ]
+       ],
+       "check": "Every pair finds the wrong sentence, and writes a better one.",
+       "hard": "They change only one word in the sentence.",
+       "easy": "Change one sentence so that it’s nearly true.",
+       "groups": {
+        "1": "You both write. Then swap.",
+        "6": "Three pairs. Each pair gives its sentences to the next pair.",
+        "12": "Six pairs. Swap with the pair next to you."
+       }
+      }
+     ],
+     "parts": [
+      "words"
+     ]
+    },
+    {
+     "same": "B6",
+     "in": false
+    }
+   ]
+  },
+  "B": {
+   "name": "Bring Kancil home",
+   "line": "The same play. Then children find ways past a hungry crocodile, and write the next scene: how does Kancil get home?",
+   "can": "give an idea, answer a problem, and act a scene they wrote.",
+   "good": "children who know the basic words, like to talk or move, or need more speaking.",
+   "pic": [
+    [
+     "deer1",
+     "I could make a boat."
+    ],
+    [
+     "croc6",
+     "No! We’ll bite it!"
+    ]
+   ],
+   "why": [
+    [
+     "In Exercise 2, children say an idea and stop. Here a crocodile answers, so they have to explain and think again.",
+     "CELTA 4g"
+    ],
+    [
+     "The new scene uses everything: the play, their ideas and their reasons. It’s harder than the book, not easier.",
+     "Training add"
+    ],
+    [
+     "Two book tasks work well at home. A child who needs them in class? Put them back in.",
+     "Delta 5k"
+    ]
+   ],
+   "steps": [
+    {
+     "same": "A1"
+    },
+    {
+     "same": "A2"
+    },
+    {
+     "same": "A3",
+     "in": false,
+     "home": "Homework: read the play aloud to someone at home."
+    },
+    {
+     "name": "Get past the crocodile",
+     "tag": "CHANGE",
+     "min": 12,
+     "one": "In pairs: Kancil says a way to cross, and the crocodile says a problem. Kancil answers it, and takes one step.",
+     "do": [
+      "Think of three other ways to cross the river.",
+      "Stand three steps apart: Kancil and the crocodile. The space between you is the river.",
+      "Kancil says a way. The crocodile says a problem. Kancil answers it, and takes one step.",
+      "A new way for each step. Three steps, and Kancil is across! Swap. Then write down your best way."
+     ],
+     "say": [
+      [
+       "Say",
+       "Kancil used the crocodiles’ backs. What are three other ways to cross? You have two minutes."
+      ],
+      [
+       "Say",
+       "Stand three steps apart. The space is the river. One of you is Kancil, and one is the crocodile."
+      ],
+      [
+       "Show",
+       "I’m Kancil: “I could make a boat.” You’re the crocodile. What’s the problem with my boat?"
+      ],
+      [
+       "Say",
+       "Answer the problem, and take one step. No answer? The crocodile helps you find one. Use a new way for each step."
+      ],
+      [
+       "Check",
+       "The crocodile says a problem, and I say nothing. Do I take a step?",
+       "No. I answer the problem first."
+      ],
+      [
+       "Check",
+       "Can I say “boat” three times?",
+       "No. Each step needs a new way."
+      ],
+      [
+       "Say",
+       "Now swap. Then write down your best way, and your answer."
+      ]
+     ],
+     "talk": [
+      [
+       "deer7",
+       "I could put rocks in the river, and jump across."
+      ],
+      [
+       "croc1",
+       "You can’t! The rocks are too small."
+      ],
+      [
+       "deer1",
+       "Then I’ll ask an elephant to bring some big ones."
+      ],
+      [
+       "croc2",
+       "Hmm. OK, take one step."
+      ]
+     ],
+     "check": "Every child crosses the river: three ways, three problems, three answers.",
+     "hard": "The crocodile asks a question: “Is it safe? Is it strong? Who can help you?” Kancil still finds the answer.",
+     "easy": "The crocodile says two problems, and Kancil answers both in one sentence.",
+     "groups": {
+      "1": "You are the crocodile first. Then swap.",
+      "6": "Three pairs. No space? Move a coin three places across the desk.",
+      "12": "Six pairs, all at once. No space? Move a coin three places across the desk."
+     },
+     "parts": [
+      "ex2"
+     ],
+     "aim": "Say an idea, hear a problem, and find an answer.",
+     "good": "a lively child who likes to talk and move.",
+     "book": "The page asks for three ways to cross the river.",
+     "why": [
+      "In the book, they say an idea and the lesson moves on. Here someone answers, so they listen, explain and think again.",
+      "Training use"
+     ],
+     "swap": [
+      {
+       "when": "If it’s too noisy",
+       "name": "Letters to the crocodile",
+       "one": "In pairs: Kancil writes a way to cross. The crocodile writes back with a problem. Kancil writes the answer.",
+       "do": [
+        "Think of two other ways to cross the river.",
+        "Write the first one to the crocodile: “I could…” Then swap papers.",
+        "Now you’re the crocodile. Write what’s wrong with the idea, and give it back.",
+        "Write your answer. Do it again with your second way. Then read your best one aloud."
+       ],
+       "say": [
+        [
+         "Say",
+         "Kancil used the crocodiles’ backs. What are two other ways? Write the first one to the crocodile."
+        ],
+        [
+         "Say",
+         "Swap papers. Now you’re the crocodile. Don’t just write “No”. Write what the problem is."
+        ],
+        [
+         "Check",
+         "Can the crocodile just write “No”?",
+         "No. The crocodile writes the problem."
+        ],
+        [
+         "Say",
+         "Give it back. Kancil, answer the problem. Then write your second way."
+        ],
+        [
+         "Say",
+         "Now read your best one to your partner."
+        ]
+       ],
+       "talk": [
+        [
+         "deer8",
+         "Dear Crocodile, I could make a bridge."
+        ],
+        [
+         "croc5",
+         "Dear Kancil, you can’t. You’re too small to carry the wood."
+        ],
+        [
+         "deer6",
+         "Dear Crocodile, my friends will help me, because I’ll give them fruit."
+        ]
+       ],
+       "check": "Every child writes two ways, two problems and two answers.",
+       "hard": "They say the sentence to you first. Then they write it.",
+       "easy": "The crocodile sounds friendly, but wants to trick Kancil.",
+       "groups": {
+        "1": "You each write a letter. Then swap.",
+        "6": "Three pairs. Everyone writes at the same time.",
+        "12": "Six pairs. Everyone writes at the same time."
+       }
+      },
+      {
+       "when": "If it isn’t fun enough",
+       "name": "Two crocodiles, one Kancil",
+       "one": "In threes: one hungry crocodile, and one who only thinks about dinner. Kancil answers both, and takes one step.",
+       "do": [
+        "Think of three other ways to cross the river.",
+        "In threes: one Kancil and two crocodiles, three steps apart. Each crocodile says a different problem.",
+        "Kancil answers both, and takes one step. Then change parts. The next Kancil starts from there.",
+        "After three steps, your Kancil is across. Write down your way, and your two answers."
+       ],
+       "say": [
+        [
+         "Say",
+         "Kancil used the crocodiles’ backs. What are three other ways? You have two minutes to think."
+        ],
+        [
+         "Say",
+         "Get into threes, and stand three steps apart. The space is the river. Crocodile 1 is always hungry. Crocodile 2 only thinks about dinner."
+        ],
+        [
+         "Say",
+         "Kancil, answer both crocodiles. No answer? They help you find one. Then take one step, and change parts."
+        ],
+        [
+         "Check",
+         "I answer only one crocodile. Do I take a step?",
+         "No. You answer both."
+        ],
+        [
+         "Say",
+         "Write down your way, and your two answers."
+        ]
+       ],
+       "talk": [
+        [
+         "deer7",
+         "I could swim very fast."
+        ],
+        [
+         "croc6",
+         "Lovely! I like fast food."
+        ],
+        [
+         "croc3",
+         "You can’t come to dinner in wet clothes!"
+        ],
+        [
+         "deer1",
+         "I’ll swim when you’re asleep. And I’ll bring a towel."
+        ]
+       ],
+       "check": "Every child is Kancil once, and answers two problems.",
+       "hard": "Each crocodile starts with “But I’m hungry…” or “But the dinner…”",
+       "easy": "Give one answer that makes both crocodiles happy.",
+       "groups": {
+        "1": "You are both crocodiles, with two voices. The child takes two steps. Then you’re Kancil for one step, and the child is both crocodiles.",
+        "6": "Two groups of three.",
+        "12": "Four groups of three."
+       }
+      }
+     ]
+    },
+    {
+     "name": "Which way is best?",
+     "tag": "KEEP",
+     "min": 7,
+     "one": "Each child says a good way to cross the river. The group chooses the best one, and says why.",
+     "do": [
+      "Answer together: How did Kancil cross the river? Was it a good idea?",
+      "In your group, each of you says one good way to cross the river.",
+      "Choose the best one together. Tell the class, and say why."
+     ],
+     "say": [
+      [
+       "Ask",
+       "How did Kancil cross the river? Was it a good idea?",
+       "He walked over the crocodiles’ backs. Yes, it worked."
+      ],
+      [
+       "Say",
+       "In your group, each say one good way to cross the river. Then choose one together. Why is it the best?"
+      ],
+      [
+       "Check",
+       "How many ways does each group choose?",
+       "One."
+      ],
+      [
+       "Say",
+       "Tell us, and I’ll write it on the board."
+      ]
+     ],
+     "talk": [
+      [
+       "blue1",
+       "Your boat is faster than my bridge."
+      ],
+      [
+       "red5",
+       "But the bridge is safer. They can’t bite it."
+      ],
+      [
+       "blue5",
+       "OK, the bridge is the best."
+      ]
+     ],
+     "check": "Each group has one idea, and every child can say why they chose it.",
+     "hard": "Ask, “Which one is safer? Which one is faster?” Then ask, “Why?”",
+     "easy": "Say why the second-best idea lost.",
+     "groups": {
+      "1": "You are the rest of the group.",
+      "6": "Two new groups of three.",
+      "12": "Four new groups of three."
+     },
+     "parts": [
+      "think"
+     ],
+     "aim": "Choose the best idea, and give a good reason.",
+     "good": "a child who needs a small group before speaking to everyone.",
+     "book": "The page asks: which way is the best? Children say why.",
+     "why": [
+      "This is a good task as it is. The idea they choose starts their new scene.",
+      "Training keep"
+     ]
+    },
+    {
+     "name": "How does Kancil get home?",
+     "tag": "ADD",
+     "min": 15,
+     "one": "Groups write the next scene of the play. Then they act it for another group.",
+     "do": [
+      "In your group, decide how Kancil gets home. You can use an idea from the board.",
+      "Write Scene 4, with six lines or more: a plan, a problem, an answer and a lesson.",
+      "Practise it once. Everyone speaks.",
+      "Act it for another group. They tell you if the plan works, and why."
+     ],
+     "say": [
+      [
+       "Say",
+       "Kancil has eaten his water apples. But his home is on the other side! And the crocodiles know his trick now, so he can’t use it again."
+      ],
+      [
+       "Show",
+       "Read this scene with me. What’s the plan? What’s the problem? What’s the answer?",
+       "He asks for a ride. The crocodile is angry, and doesn’t eat fruit. He says sorry, and the fruit is sweet."
+      ],
+      [
+       "Say",
+       "Now write your own Scene 4. It needs a plan, a problem, an answer and a lesson. Your plan must be different. You have seven minutes."
+      ],
+      [
+       "Check",
+       "Can Kancil count the crocodiles again?",
+       "No. They know that trick."
+      ],
+      [
+       "Check",
+       "What four things do you need?",
+       "A plan, a problem, an answer and a lesson."
+      ],
+      [
+       "Say",
+       "Act it for another group. Everyone speaks."
+      ],
+      [
+       "Ask",
+       "Does the plan work? Why?"
+      ]
+     ],
+     "talk": [
+      [
+       "deer7",
+       "Crocodiles, look at my new bridge! It’s higher than your teeth."
+      ],
+      [
+       "croc6",
+       "I can break it with my tail!"
+      ],
+      [
+       "deer1",
+       "Please don’t! Your babies can play on it, too."
+      ],
+      [
+       "croc3",
+       "My babies? Oh… OK. Don’t break it!"
+      ]
+     ],
+     "check": "Every child says at least two lines. The scene has a plan, a problem, an answer and a lesson.",
+     "hard": "They say the scene aloud first, line by line, and one child writes. They still need all four things.",
+     "easy": "Give the crocodile a clever plan, too. Who is the cleverest now?",
+     "groups": {
+      "1": "Write it together. The child is Kancil, and you are the Narrator and the crocodile. Then swap.",
+      "6": "Two groups of three: Narrator, Kancil and a crocodile. Each group watches the other.",
+      "12": "Four groups of three: Narrator, Kancil and a crocodile. Two groups work together."
+     },
+     "example": [
+      [
+       "Narrator",
+       "Kancil ate five water apples. Now he wants to go home."
+      ],
+      [
+       "Kancil",
+       "Hello, Crocodiles! Can you take me across the river, please?"
+      ],
+      [
+       "Crocodile",
+       "No! You tricked us. Now I want to eat you!"
+      ],
+      [
+       "Kancil",
+       "I’m sorry. But I can give you some water apples, because I can reach the tree."
+      ],
+      [
+       "Crocodile",
+       "But I don’t eat fruit."
+      ],
+      [
+       "Kancil",
+       "Try one. It’s sweeter than me!"
+      ],
+      [
+       "Narrator",
+       "The lesson of this story: it’s better to say sorry than to run away."
+      ]
+     ],
+     "aim": "Use the whole lesson in one task: the story, a plan, a problem and an answer.",
+     "good": "a child who is ready to use English freely.",
+     "book": "The play ends when Kancil has his fruit. But he’s on the wrong side of the river, and the crocodiles know his trick.",
+     "why": [
+      "They write a play script, like the one they have just read, and use the whole lesson for one purpose.",
+      "Training add"
+     ],
+     "swap": [
+      {
+       "when": "If it’s too noisy",
+       "name": "Draw Scene 4",
+       "one": "Groups make Scene 4 as a comic, with words for every animal. Another group reads it.",
+       "do": [
+        "In your group, decide how Kancil gets home. You can use an idea from the board.",
+        "Fold the paper into four. Plan the scene: the plan, the problem, the answer and the lesson.",
+        "Each picture needs at least two sentences. Draw quickly. The words are more important.",
+        "Swap with another group. Read it aloud together, quietly. Write if the plan works, and why."
+       ],
+       "need": "One big sheet of paper for each group.",
+       "say": [
+        [
+         "Say",
+         "Kancil has eaten his water apples. But his home is on the other side! And the crocodiles know his trick now, so he can’t use it again."
+        ],
+        [
+         "Say",
+         "Make a comic with four pictures: the plan, the problem, the answer and the lesson. Write two sentences or more for each one."
+        ],
+        [
+         "Check",
+         "Is a picture with no words OK?",
+         "No. It needs two sentences or more."
+        ],
+        [
+         "Say",
+         "You have nine minutes. Draw quickly, and write well."
+        ],
+        [
+         "Say",
+         "Swap, and read. Does the plan work? Write why."
+        ]
+       ],
+       "talk": [
+        [
+         "blue8",
+         "Picture 2. The crocodile says, “You tricked us, so we won’t help you.”"
+        ],
+        [
+         "red8",
+         "And Kancil says, “I’m sorry. I was hungry, too.”"
+        ]
+       ],
+       "check": "Every child writes at least two sentences, and the comic has all four parts.",
+       "hard": "They say each sentence aloud before they write it.",
+       "easy": "Add what each animal is thinking, not only what it says.",
+       "groups": {
+        "1": "You each draw two pictures. Then read it together.",
+        "6": "Two groups of three. They swap comics.",
+        "12": "Four groups of three. Two groups swap comics."
+       }
+      },
+      {
+       "when": "If it isn’t fun enough",
+       "name": "Stop the scene!",
+       "one": "Groups act Scene 4. Another group stops them two times, and asks one of the animals a question.",
+       "do": [
+        "In your group, decide how Kancil gets home. You can use an idea from the board.",
+        "Write Scene 4, with six lines or more. You need a plan, a problem, an answer and a lesson.",
+        "Act it for another group. They call “Stop!” two times, and ask an animal a question.",
+        "Answer as your animal, then go on with the scene."
+       ],
+       "say": [
+        [
+         "Say",
+         "Kancil has eaten his water apples. But his home is on the other side! And the crocodiles know his trick now, so he can’t use it again."
+        ],
+        [
+         "Say",
+         "Write Scene 4 with a plan, a problem, an answer and a lesson. You have seven minutes."
+        ],
+        [
+         "Say",
+         "Now act it for another group. If you’re watching, call “Stop!” two times, and ask one of the animals a question. That animal answers."
+        ],
+        [
+         "Check",
+         "Someone asks the crocodile a question. Who answers?",
+         "The crocodile."
+        ],
+        [
+         "Ask",
+         "Does the plan work? Why?"
+        ]
+       ],
+       "talk": [
+        [
+         "red7",
+         "Stop! Crocodile, why do you believe him this time?"
+        ],
+        [
+         "croc1",
+         "Because he said sorry. And I’m tired of being angry."
+        ]
+       ],
+       "check": "Every child speaks in the scene, and asks or answers a question.",
+       "hard": "The group that watches writes its two questions before the scene starts.",
+       "easy": "Ask a question that is hard for Kancil to answer honestly.",
+       "groups": {
+        "1": "Act it together: the child is Kancil. You each call “Stop!” once.",
+        "6": "Two groups of three. Each group watches the other.",
+        "12": "Four groups of three. Two groups work together."
+       }
+      }
+     ]
+    },
+    {
+     "name": "What does my story teach?",
+     "tag": "ADD",
+     "min": 6,
+     "one": "Alone, children write three sentences: how Kancil gets home, why it works, and the lesson.",
+     "do": [
+      "Alone, write how Kancil gets home. Use your scene, or a new idea.",
+      "Write why the plan works. Use “because”.",
+      "Write the lesson of your story. Then read your sentences to a partner."
+     ],
+     "say": [
+      [
+       "Say",
+       "The story on the page teaches us something. What is it?",
+       "Being clever is better than being big."
+      ],
+      [
+       "Say",
+       "What’s the lesson of your story? Write three sentences, alone: how he gets home, why it works, and the lesson."
+      ],
+      [
+       "Check",
+       "Do you write with your group?",
+       "No. I write alone."
+      ],
+      [
+       "Say",
+       "Read your sentences to a partner. Tonight, tell your new ending to someone at home."
+      ]
+     ],
+     "talk": [
+      [
+       "blue8",
+       "Kancil makes a high bridge. It works because the monkeys help him. The lesson is: ask your friends when you have a problem."
+      ]
+     ],
+     "check": "Three sentences from every child, with “because” and their own lesson.",
+     "hard": "They tell you the three answers first. Then they write them.",
+     "easy": "Do you agree that being clever is better than being big? Is it ever OK to trick someone? Say why.",
+     "groups": {
+      "1": "You both write. Then read to each other.",
+      "6": "Everyone writes alone. Then three pairs.",
+      "12": "Everyone writes alone. Then six pairs."
+     },
+     "example": [
+      [
+       "How he gets home",
+       "Kancil gives the crocodiles some water apples, and they take him across."
+      ],
+      [
+       "Why it works",
+       "It works because he says sorry first."
+      ],
+      [
+       "The lesson",
+       "You don’t need to trick people to get help."
+      ]
+     ],
+     "aim": "Show what each child can do without help.",
+     "good": "a quiet child who shows more on paper.",
+     "book": "The play ends with a lesson. Now each child writes the lesson of their own scene.",
+     "why": [
+      "After group work, you need to know what each child can do. Three sentences show you.",
+      "Training show"
+     ],
+     "swap": [
+      {
+       "when": "If it isn’t fun enough",
+       "name": "Crocodile News",
+       "one": "Each child writes the news about Kancil. Then they read it like someone on TV.",
+       "do": [
+        "Alone, write the news: how Kancil got home today.",
+        "Write why the plan worked. Use “because”.",
+        "End with the lesson of the story. Then read your news to a partner, like someone on TV."
+       ],
+       "say": [
+        [
+         "Say",
+         "Good evening! This is Crocodile News. A mouse deer crossed the river today. How did he do it?"
+        ],
+        [
+         "Say",
+         "Write the news, alone. Three sentences: how he got home, why it worked, and the lesson."
+        ],
+        [
+         "Check",
+         "Do you write with your group?",
+         "No. I write alone."
+        ],
+        [
+         "Say",
+         "Now read your news to a partner. Tonight, read it to someone at home."
+        ]
+       ],
+       "talk": [
+        [
+         "red6",
+         "Today Kancil crossed the river on a leaf. It worked because the crocodiles were asleep. The lesson is: wait for the right time."
+        ]
+       ],
+       "check": "Three sentences from every child, with “because” and their own lesson.",
+       "hard": "They tell you the news first. Then they write it.",
+       "easy": "Add what a crocodile said about it.",
+       "groups": {
+        "1": "You both write the news. Then read it to each other.",
+        "6": "Everyone writes alone. Then three pairs.",
+        "12": "Everyone writes alone. Then six pairs."
+       }
+      }
+     ]
+    },
+    {
+     "same": "A6",
+     "in": false,
+     "home": "Homework: write what the three words mean. Read them out next lesson."
+    }
+   ]
+  }
+ }
+}
