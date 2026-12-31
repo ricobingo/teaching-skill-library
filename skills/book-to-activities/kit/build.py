@@ -171,7 +171,8 @@ def blank():
     pic={os.path.basename(f)[:-5]:b64(f,'image/webp') for f in sorted(glob.glob(os.path.join(PICS,'*.webp')))}
     font=''.join('@font-face{font-family:Nunito;font-weight:%d;src:url(%s)}'%(x,b64(os.path.join(K,'font','n%d.woff2'%x),'font/woff2')) for x in (400,600,700,800))
     r=lambda f:open(os.path.join(K,f),encoding='utf-8').read()
-    first="""const L=window.LESSON,PIC=%s,SIT=%s,WHY={...%s,...(L.quotes||{})};
+    first="""if(!window.LESSON)document.body.innerHTML='<main><h1>This page can’t find the lesson</h1><p class="lead">Keep Lesson.html, lesson.js and the photo in one folder. Still not working? Ask your AI to check lesson.js for a missing comma or quote mark.</p></main>';
+const L=window.LESSON,PIC=%s,SIT=%s,WHY={...%s,...(L.quotes||{})};
 for(const p of 'AB')L.plans[p].steps=L.plans[p].steps.map(s=>{if(!s.same)return s;const o=L.plans[s.same[0]].steps[s.same.slice(1)-1],c={...o,...s};delete c.same;return c});
 if(L.scene)PIC.scene=PIC[L.scene];
 Promise.all(L.pages.map((g,i)=>new Promise(ok=>{const m=new Image();m.onload=()=>{g.w=m.naturalWidth;g.h=m.naturalHeight;ok()};m.onerror=()=>{g.w=1000;g.h=1400;ok()};PIC['page'+(i+1)]=m.src=g.file}))).then(()=>{document.title=L.title;

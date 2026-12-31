@@ -48,7 +48,7 @@ Look at `example/kancil/lesson.json` while you read this. The build tool checks 
 | `size` | 1, 6 or 12, the nearest to the teacher’s class. The page opens on it |
 | `aim` | “In both plans, every child can …”, up to 26 words |
 | `note` | “No class has tried this lesson yet. …” and where the answers come from |
-| `pages` | `book.py` gives you this line |
+| `pages` | `book.py` gives you this line. For a photo, write it yourself: `[{"file": "page-1.jpg", "name": "The page"}]`. The file name must be exactly right |
 | `boxes` | every exercise on the page: `"act": [[1, 7.4, 82.5, 33, 88]]`. That is picture 1 (not the page number), left, top, right, bottom, in per cent. Look at the picture, and measure. One box for one exercise. Is it in two places? Add a second rectangle to the same box |
 | `scene` | a background from `kit/pictures`: river, room, street, pier, circus, curtain. Or leave it out |
 | `quotes` | only if a line from the Teacher’s Book is a reason: `{"Teacher’s Book": ["Power Up 2 Teacher’s Book, page 33", "“…”"]}` |
@@ -79,6 +79,18 @@ Look at `example/kancil/lesson.json` while you read this. The build tool checks 
 The same step in both plans? Write `{"same": "A2"}`: the second step in the list of plan A. Count the ones you left out, too. To leave it out: `{"same": "A2", "in": false, "home": "Homework: …"}`. So the teacher can put it back, ready to teach. Only an ADD step needs no `home`.
 
 **The people:** open `kit/pictures/all-people.jpg` and choose. Children are red and blue. Students are jumper, captain, lime and photo. The first speaker is on the left, everyone else on the right. New pictures go in a `pictures` folder in the lesson.
+
+## What the build tool checks
+You only need this list when there’s no Python.
+- The most words: `book` 14, `note` 45, `when` 6. All the others are in the tables above.
+- No sentence has more than 15 words. No brackets, dashes or semicolons in the instructions.
+- Curly quotes, and no step numbers in a sentence.
+- Every box is in both plans. A step can use it, or be left out with `"in": false`. Two steps in one lesson never share a box.
+- Every CHANGE and ADD has a `Check` line with its answer, and one or two `swap`s. Every ADD has an `example`.
+- `groups` says something different for 1, 6 and 12.
+- Every picture name is in `kit/pictures`. Every `why` code is in `kit/reasons.json`.
+- Every lesson is 60 minutes or more.
+- None of these words: gist, elicit, monitor, scaffold, sentence frame, sentence starter, verb form, mingle, trio, learner, ICQ, CCQ.
 
 ## The words
 - Write as a kind teacher speaks. Short sentences. Words the children know.

@@ -28,7 +28,7 @@ Run the commands from this skill’s folder. Make the lesson folder in the teach
 
 **1. Find the pages.**
 `python3 kit/book.py "<the teacher’s sentence>" <new lesson folder>`
-- **READY**: open every picture it saved. Is the page number right? Can you read every word? Not told how many children, or how old? Plan for 6, and for the age `book.py` gives you. Go on, and don’t wait.
+- **READY**: open every picture it saved. Is the page number right? Can you read every word? Not told how many children, or how old? Plan for 6, and for the age `book.py` gives you. Only a photo? Guess the age from the page, and say so. Go on, and don’t wait.
 - **ASK**: ask the teacher that one thing, and wait.
 - **A photo from the teacher?** Skip `book.py`. Save it in the lesson folder as `page-1.jpg` or `page-1.png`, the right way up. Can’t read a word? Ask for a new photo. Can’t see pictures with this model? Ask the teacher to choose one that can.
 - **A whole book as a PDF?** Put it on the shelf once: `bookshelf.md`.
@@ -65,11 +65,12 @@ Fix, build again, and look again.
 **7. Give the teacher the page,** and two sentences: what A is, and what B is. Then one line: what you guessed, or couldn’t find. Nothing more.
 
 ## No Python
-1. A photo needs no `book.py`. For ideas, read `kit/ideas.json`: search for the job, and open three.
-2. Copy `kit/blank.html` into the lesson folder. Call it `Lesson.html`.
-3. Next to it, put the photo and `lesson.js`. That file is `window.LESSON = {…};`, with the same things inside as `lesson.json`.
-4. Nothing checks the lesson for you now. So count the words with the table in `guide.md`, and do the list in step 6 slowly.
-5. Tell the teacher to keep the three files together.
+Do steps 1 to 4, 6 and 7 as usual, with these changes:
+1. **Photo:** it needs no `book.py`.
+2. **Ideas:** search `kit/ideas.json` for one of the ten jobs: warm up, guess before reading, show meaning, say it well, practise with help, read for main idea, read for details, use it freely, remember it, check everyone. Then read three ideas.
+3. **Page:** copy `kit/blank.html` into the lesson folder, and call it `Lesson.html`. Write `lesson.js` next to it, not `lesson.json`. It’s the same lesson, but it starts with `window.LESSON = ` and ends with `;`. One missing comma or quote mark breaks the page, so read the file once more.
+4. **Check:** nothing counts for you now. Go through “What the build tool checks” in `guide.md`, line by line. Look at the photo again, and check the numbers of every box.
+5. **Tell the teacher**, in one more line: keep `Lesson.html`, `lesson.js` and the photo together in one folder.
 
 ## When the teacher answers
 | The teacher says | You do |
